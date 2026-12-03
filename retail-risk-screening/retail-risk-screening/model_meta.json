@@ -1,0 +1,60 @@
+{
+  "model_name": "Random Forest",
+  "features": [
+    "Larceny_Theft_Rate",
+    "Burglary_Rate",
+    "Robbery_Rate",
+    "Aggravated_Assault_Rate",
+    "Motor_Vehicle_Theft_Rate",
+    "FBI_Population"
+  ],
+  "labels": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "class_q1": 1065.6443867636406,
+  "class_q2": 2201.858826674124,
+  "sklearn_version": "1.9.1",
+  "training_pairs": 18873,
+  "rf_params": {
+    "n_estimators": 150,
+    "max_depth": 12,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "metrics": {
+    "val_macro_f1": 0.8098619167071773,
+    "test_macro_f1": 0.7963614117366479,
+    "test_accuracy": 0.8002417648836506,
+    "test_high_recall": 0.8855291576673866
+  },
+  "train_range": {
+    "Larceny_Theft_Rate": [
+      0.0,
+      875000.0
+    ],
+    "Burglary_Rate": [
+      0.0,
+      450000.0
+    ],
+    "Robbery_Rate": [
+      0.0,
+      11707.317073170732
+    ],
+    "Aggravated_Assault_Rate": [
+      0.0,
+      43750.0
+    ],
+    "Motor_Vehicle_Theft_Rate": [
+      0.0,
+      82075.47169811321
+    ],
+    "FBI_Population": [
+      16.0,
+      8299271.0
+    ]
+  }
+}
